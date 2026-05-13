@@ -1,0 +1,94 @@
+/* Reset básico */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+/* Corpo da página */
+body {
+font-family: 'Poppins', sans-serif;
+background-color: #fff7f0;
+color: #333;
+line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+background-color: #ff914d;
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+h1 {
+font-family: 'Playfair Display', serif;
+font-size: 2.2rem;
+}
+
+/* Conteúdo principal */
+main {
+max-width: 800px;
+margin: auto;
+padding: 20px;
+}
+
+/* Imagem */
+img {
+width: 100%;
+border-radius: 12px;
+margin-bottom: 20px;
+}
+
+/* Títulos */
+h2 {
+color: #d35400;
+margin-top: 20px;
+margin-bottom: 10px;
+}
+
+h3 {
+color: #8e4400;
+margin-top: 15px;
+}
+
+/* Listas */
+ul, ol {
+margin-left: 20px;
+margin-bottom: 15px;
+}
+
+li {
+margin-bottom: 8px;
+}
+
+/* Botão */
+button {
+background-color: #6b3e26;
+color: white;
+border: none;
+padding: 12px 20px;
+border-radius: 8px;
+cursor: pointer;
+margin-top: 20px;
+}
+
+button:hover {
+background-color: #4a2a1a;
+}
+
+/* Rodapé */
+footer {
+text-align: center;
+padding: 15px;
+background-color: #eee;
+margin-top: 30px;
+}
+
+/* Responsividade (celular) */
+@media (max-width: 600px) {
+h1 {
+font-size: 1.6rem;
+}
+}
